@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resorts</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--CSS-->
+    <link href="resorts.css" rel="stylesheet">
+</head>
+<body>
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAV BAR -->
+    <nav class="nav-bar">
+        <a href="index.html" class="Logo">
+            <span class="icon"></span>SUMMERA
+        </a>
+        <button class="menu-bar-but" id="menu-bar-but">☰</button>
+    </nav>
+
+    <!-- MORE SHEET OVERLAY (Side Menu) -->
+    <div class="more-sheet-overlay" id="more-sheet-overlay">
+        <div class="more-sheet">
+            <a href="index.html" class="overlay-link">Home</a>
+            <a href="about.html" class="overlay-link">About Us</a>
+            <a href="resorts.html" class="overlay-link">Resorts</a>
+            <a href="hotels.html" class="overlay-link">Hotels</a>
+            <a href="offers.html" class="overlay-link">Offers</a>
+            <a href="contact.html" class="overlay-link">Contact</a>
+            <a href="register.html" class="overlay-link">Register</a>
+            <a href="login.html" class="overlay-link">Login</a>
+            <a href="profile.html" class="overlay-link">Profile</a>
+            <button class="more-close" id="more-close">Close</button>
+        </div>
+    </div>
+    <!-- BACKGROUND WITH OVERLAY -->
+    <div class="background">
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="Hero">
+        <div class="hero-text">
+            <h1>LUXURY RESORTS</h1><br>
+            <h2>Luxury Resorts Across Egypt</h2>
+            <p>Discover coastal paradises across Dahab, Soma Bay & Red Sea</p>
+        </div>
+    </section>
+    <!--FILTER-->
+    <section class="filter">
+            <div class="location">
+                <label for="location-select">Location</label>
+                <select id="location-select" class="filter-select">
+                    <option value="all">All Locations</option>
+                    <option value="dahab">Dahab</option>
+                    <option value="soma-bay">Soma Bay</option>
+                    <option value="sharm">Sharm El Sheikh</option>
+                    <option value="hurghada">Hurghada</option>
+                    <option value="north-coast">North Coast</option>
+                    <option value="elgouna">El Gouna</option>
+                </select>
+            </div>
+            <div class="price">
+                <label for="price-select">Price Range</label>
+                <select id="price-select" class="filter-select">
+                    <option value="all">All Prices</option>
+                    <option value="under-150">Under $150 / night</option>
+                    <option value="150-250">$150 - $250 / night</option>
+                    <option value="250-400">$250 - $400 / night</option>
+                    <option value="above-400">$400+ / night</option>
+                </select>
+            </div>
+            <div>
+                <button class="search-button" id="search-button" type="button">Search</button>
+            </div>
+        </section>
+
+<!-- RESORTS SECTION -->
+<section class="resorts">
+    <div class="resorts-cards" id="resort-dahab" data-location="dahab" data-price="120">
+        <img src="images/Resorts/Dahab.png" alt="Dahab Lagoon">
+        <div class="resorts-content">
+            <h3>Dahab</h3>
+            <span class="price">120$ / night</span>
+            <p>Experience serene coastal living with crystal-clear lagoon waters...</p>
+            <button onclick="openDetails('dahab')" class="details-btn">More</button>
+        </div>
+    </div>
+
+    <div class="resorts-cards" id="resort-elgouna" data-location="elgouna" data-price="200">
+        <img src="images/Resorts/El Gouna Chalet.png" alt="El Gouna Chalet">
+        <div class="resorts-content">
+            <h3>El Gouna</h3>
+            <span class="price">200$ / night</span>
+            <p>Discover luxury and elegance with private lagoon access...</p>
+            <button onclick="openDetails('elgouna')" class="details-btn">More</button>
+        </div>
+    </div>
+
+    <div class="resorts-cards" id="resort-hurghada" data-location="hurghada" data-price="180">
+        <img src="images/Resorts/Hurghada Chalet.png" alt="Hurghada Chalet">
+        <div class="resorts-content">
+            <h3>Hurghada</h3>
+            <span class="price">180$ / night</span>
+            <p>The perfect family getaway featuring private beach access...</p>
+            <button onclick="openDetails('hurghada')" class="details-btn">More</button>                   
+        </div>
+    </div>
+
+    <div class="resorts-cards" id="resort-north-coast" data-location="north-coast" data-price="350">
+        <img src="images/Resorts/North Coast Villa.png" alt="North Coast Villa">
+        <div class="resorts-content">
+            <h3>North Coast Villa</h3>  
+            <span class="price">350$ / night</span>
+            <p>Exclusive beachfront villas offering pristine white sands...</p>
+            <button onclick="openDetails('north-coast')" class="details-btn">More</button>
+        </div>
+    </div>
+
+    <div class="resorts-cards" id="resort-sharm" data-location="sharm" data-price="280">
+        <img src="images/Resorts/Sharm El Sheikh.png" alt="Sharm El Sheikh">
+        <div class="resorts-content">
+            <h3>Sharm El Sheikh</h3>
+            <span class="price">280$ / night</span>
+            <p>Immerse yourself in world-renowned coral reefs...</p>
+            <button onclick="openDetails('sharm')" class="details-btn">More</button>
+        </div>
+    </div>
+
+    <div class="resorts-cards" id="resort-soma-bay" data-location="soma-bay" data-price="450">
+        <img src="images/Resorts/Soma Bay Island.png" alt="Soma Bay Island">
+        <div class="resorts-content">
+            <h3>Soma Bay</h3>
+            <span class="price">450$ / night</span>
+            <p>An exclusive peninsula retreat featuring championship golf courses...</p>
+            <button onclick="openDetails('soma-bay')" class="details-btn">More</button>
+        </div>
+    </div>
+    <div class="resorts-cards" id="resort-soma-bay" data-location="soma-bay" data-price="450">
+        <img src="images/Resorts/404.jpg" alt="Soma Bay Island">
+        <div class="resorts-content">
+            <h3>Alexandria</h3>
+            <span class="price">50$ / night</span>
+            <p>An exclusive peninsula retreat featuring championship golf courses...</p>
+            <button onclick="window.location.href='404.html'" class="details-btn">More</button>
+        </div>
+    </div>
+</section>
+
+            <!--FOOTER-->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="Logo">SUMMERA</a>
+                <p>Your gateway to luxury resorts and hotels across Egypt's most beautiful destinations.</p>
+            </div>
+            <div class="footer-links">
+                <h4>
+                    Quick Links
+                </h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resorts.html">Resorts</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SUMMERA. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="resort.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - SUMMERA</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+    <!-- CURSOR -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAV BAR -->
+    <nav class="nav-bar">
+        <a href="index.html" class="Logo">
+            <span class="icon"></span>SUMMERA
+        </a>
+        <button class="menu-bar-but" id="menu-bar-but">☰</button>
+    </nav>
+
+    <!-- MORE SHEET OVERLAY (Side Menu) -->
+    <div class="more-sheet-overlay" id="more-sheet-overlay">
+        <div class="more-sheet">
+            <a href="index.html" class="overlay-link">Home</a>
+            <a href="about.html" class="overlay-link">About Us</a>
+            <a href="resorts.html" class="overlay-link">Resorts</a>
+            <a href="hotels.html" class="overlay-link">Hotels</a>
+            <a href="offers.html" class="overlay-link">Offers</a>
+            <a href="contact.html" class="overlay-link">Contact</a>
+            <a href="register.html" class="overlay-link">Register</a>
+            <a href="login.html" class="overlay-link">Login</a>
+            <a href="profile.html" class="overlay-link">Profile</a>
+            <button class="more-close" id="more-close">Close</button>
+        </div>
+    </div>
+    <!-- BACKGROUND WITH OVERLAY -->
+    <div class="background">
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- PROFILE CONTAINER -->
+    <main class="profile-container">
+        <!-- USER INFO HEADER -->
+        <div class="user-card">
+            <div class="avatar" id="user-avatar">U</div>
+            <div class="user-details">
+                <h2 id="user-name">User Name</h2>
+                <p id="user-email">user@example.com</p>
+            </div>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+
+        <!-- TABS NAVIGATION -->
+        <div class="profile-tabs">
+            <button class="tab-btn active" data-tab="saved">Saved Items</button>
+            <button class="tab-btn" data-tab="settings">Account Settings</button>
+        </div>
+
+        <!-- TAB CONTENT: SAVED ITEMS -->
+        <div class="tab-content active" id="saved">
+            <h3>Your Saved Destinations & Hotels</h3>
+            <div id="saved-items-list" class="saved-list">
+                <!-- Data will be loaded dynamically via profile.js -->
+            </div>
+        </div>
+
+        <!-- TAB CONTENT: ACCOUNT SETTINGS -->
+        <div class="tab-content" id="settings">
+            <h3>Account Details</h3>
+            <div class="settings-group">
+                <p><strong>Account Status:</strong> Active Member</p>
+                <p><strong>Membership:</strong> Explorer Plan</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="Logo">SUMMERA</a>
+                <p>Your gateway to luxury resorts and hotels across Egypt's most beautiful destinations.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resorts.html">Resorts</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SUMMERA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS SCRIPTS -->
+    <script src="main.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>

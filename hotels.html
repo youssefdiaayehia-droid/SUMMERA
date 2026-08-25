@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SUMMERA</title>
+</head>
+<body>
+   <nav class="navbar">
+    <div class="logo">
+        <a href="index.html" class="Logo">SUMMERA</a> 
+    </div>
+    <button class="menu-btn">
+        <span class="menu-icon">&#9776</span> Menu
+    </button>
+   </nav>
+
+    <!-- MORE SHEET OVERLAY (Side Menu) -->
+    <div class="more-sheet-overlay" id="more-sheet-overlay">
+        <div class="more-sheet">
+            <a href="index.html" class="overlay-link">Home</a>
+            <a href="about.html" class="overlay-link">About Us</a>
+            <a href="resorts.html" class="overlay-link">Resorts</a>
+            <a href="hotels.html" class="overlay-link">Hotels</a>
+            <a href="offers.html" class="overlay-link">Offers</a>
+            <a href="contact.html" class="overlay-link">Contact</a>
+            <a href="register.html" class="overlay-link">Register</a>
+            <a href="login.html" class="overlay-link">Login</a>
+            <a href="profile.html" class="overlay-link">Profile</a>
+            <button class="more-close" id="more-close">Close</button>
+        </div>
+    </div>
+
+   <section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">LUXURY HOTELS</h1>
+        <p class="hero-subtitle">Fixed premium staycations & boutique hotels across Egypt</p>
+    </div>
+   </section>
+
+   <div class="search-container">
+    <form class="search-bar">
+        <div class="input-group">
+            <label for="city">City</label>
+            <select id="city" class="custom-input">
+                <option value="cairo">Cairo</option>     
+                <option value="Alex">Alexandria</option>
+                <option value="luxor">Luxor</option>
+                <option value="aswan">Aswan</option>
+                <option value="siwa">Siwa</option>
+                <option value="fayoum">Fayoum</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="checkin">Check-in:</label>
+            <input type="date" id="checkin" class="custom-input">
+        </div>
+
+        <button type="submit" class="search-btn">
+            <span>&#128269</span>Search Hotels
+        </button>
+    </form>
+   </div>
+
+   <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/143184823.jpg?k=c396328d581602bdd8fa688ede1446831eb49c41743e4547e2e92bca7b651267&o=" 
+            alt="Cairo Grand Hotel" class="hotel-img">
+            <span class="badge">Downtown Hub</span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 3-Stars </span>
+                <h2 class="hotel-name">Cairo Grand Hotel</h2>
+                <p class="location">&#128205 Downtown , Cairo</p>
+                 <p class="description">
+                An affordable 3-star property featuring low-key rooms...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$39<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+    <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://www.inside-egypt.com/img/thumbs/w1200h800q85/news/8e5b01192e98cd0057f5.webp" 
+            alt="Alexandria Palace" class="hotel-img">
+            <span class="badge">Historic Seafront</span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 4-Stars </span>
+                <h2 class="hotel-name">Alexandria Palace</h2>
+                <p class="location">&#128205 El-Gaish Road, El-Shohada, Al Attarin, Alexandria</p>
+                <p class="description">
+                A striking, turn-of-the-century historic palace featuring antique decor...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$91<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+   <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK4pqdhFuT0LLs77w2FUxUqCdpFyZwzH9KFxxpvMQ7qr1BdBqmHBNwg_s&s=10" 
+            alt="Luxor Nile" class="hotel-img">
+            <span class="badge">Nile Oasis </span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 5-star </span>
+                <h2 class="hotel-name">Luxor Nile Hotel</h2>
+                <p class="location">&#128205 Khaled Ibn El Walid Street, Luxor</p>
+                 <p class="description">
+                A luxurious 5-star haven featuring multiple international restaurants...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$161<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+   <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/70/42/d5/hotel-exterior-nile-view.jpg?w=1400&h=-1&s=1" 
+            alt="Aswan Nile" class="hotel-img">
+            <span class="badge">Budget Riverside View </span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 4-Star</span>
+                <h2 class="hotel-name">Aswan Nile Hotel</h2>
+                <p class="location">&#128205 El-Zawya El-Hamraa El-Balad, Aswan</p>
+                 <p class="description">
+                A down-to-earth hotel featuring functional...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$54<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+   <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/03/be/f4/0e/resort.jpg?w=900&h=500&s=1" 
+            alt="Siwa Oasis Lodge" class="hotel-img">
+            <span class="badge">Desert Eco-Retreat</span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 3-Stars </span>
+                <h2 class="hotel-name">Siwa Oasis Lodge</h2>
+                <p class="location">&#128205 Siwa Oasis, Marsa Matrouh </p>
+                <p class="description">
+                An authentic desert-style lodge featuring rooms...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$49<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+   <section class="hotels-container">
+    <article class="hotel-card">
+        <div class="card-image-wrapper">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/e5/59/f4/byoum-lakeside-hotel.jpg?w=1400&h=-1&s=1" 
+            alt="Fayoum Lake" class="hotel-img">
+            <span class="badge">Lakeside Oasis</span>
+        </div>
+        <div class="card-details">
+            <div class="card-header">
+                <span class="stars">&#11088 4-Stars </span>
+                <h2 class="hotel-name">Fayoum Lake Hotel</h2>
+                <p class="location">&#128205 Lake Qarun Tourist Road, near Tunis Village, Fayoum</p>
+                <p class="description">
+                A peaceful desert oasis hotel where all rooms face Lake Qarun...</p>
+            </div>
+            <div class="card-footer">
+                <div class="price">$70<span>/night</span></div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </article>
+   </section>
+
+
+   <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+        <a href="index.html" class="Logo">SUMMERA</a>
+    </div>
+    
+            <div class="footer-links">
+                <h4>
+                    Quick Links
+                </h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resorts.html">Resorts</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+
+
+    <div class="footer-copyright">
+      © 2026 SUMMERA
+    </div>
+  </div>
+        </div>  
+</footer>
+
+
+  <script src="main.js"></script>    
+</body>
+</html>

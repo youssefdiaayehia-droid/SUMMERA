@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resort Details</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--CSS-->
+    <link href="details.css " rel="stylesheet"></head>
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAV BAR -->
+    <nav class="nav-bar">
+        <a href="index.html" class="Logo">
+            <span class="icon"></span>SUMMERA
+        </a>
+        <button class="menu-bar-but" id="menu-bar-but">☰</button>
+    </nav>
+
+    <!-- MORE SHEET OVERLAY (Side Menu) -->
+    <div class="more-sheet-overlay" id="more-sheet-overlay">
+        <div class="more-sheet">
+            <a href="index.html" class="overlay-link">Home</a>
+            <a href="about.html" class="overlay-link">About Us</a>
+            <a href="resorts.html" class="overlay-link">Resorts</a>
+            <a href="hotels.html" class="overlay-link">Hotels</a>
+            <a href="offers.html" class="overlay-link">Offers</a>
+            <a href="contact.html" class="overlay-link">Contact</a>
+            <a href="register.html" class="overlay-link">Register</a>
+            <a href="login.html" class="overlay-link">Login</a>
+            <a href="profile.html" class="overlay-link">Profile</a>
+            <button class="more-close" id="more-close">Close</button>
+        </div>
+    </div>
+
+    <!-- BACKGROUND WITH OVERLAY -->
+    <div class="background">
+        <div class="bg-overlay"></div>
+    </div>
+
+        <!-- HERO SECTION (IMAGE ONLY) -->
+    <div class="hero">
+        <div class="hero-container">
+            <img id="resort-img" src="" alt="Resort Image">
+        </div>
+    </div>
+
+
+<main class="resort-details-container">
+
+
+
+    <!-- DETAILS INFO SECTION -->
+    <div class="resort-info">
+        <h1 id="resort-name"></h1>
+        <p id="resort-location" class="location"></p>
+        <p id="resort-rating" class="rating"></p>
+        <h3 id="resort-price" class="price"></h3>
+        
+        <div class="overview-section">
+            <h3>Overview</h3>
+            <p id="resort-overview"></p>
+        </div>
+
+        <div class="amenities-section">
+            <h3>Amenities</h3>
+            <ul id="resort-amenities"></ul>
+        </div>
+
+        <div class="map-section">
+            <h3>Location Map</h3>
+            <iframe id="resort-map" src="" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+</main>
+
+
+        <!--FOOTER-->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="Logo">SUMMERA</a>
+                <p>Your gateway to luxury resorts and hotels across Egypt's most beautiful destinations.</p>
+            </div>
+            <div class="footer-links">
+                <h4>
+                    Quick Links
+                </h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resorts.html">Resorts</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SUMMERA. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="resort.js"></script>
+</body>
+</html>

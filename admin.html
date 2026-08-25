@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - SUMMERA</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .admin-card {
+            background: #0f2337;
+            border: 2px solid #b17a35;
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            color: #ffffff;
+        }
+
+        .admin-card h2 {
+            color: #ffffff;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #b17a35;
+            padding-bottom: 8px;
+        }
+
+        .admin-form .input-group {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .admin-form label {
+            color: #b17a35;
+            font-weight: 600;
+        }
+
+        .admin-form input, .admin-form textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #17324d;
+            background: #17324d;
+            color: #ffffff;
+            font-size: 1rem;
+        }
+
+        .admin-btn {
+            background: #b17a35;
+            color: #ffffff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .admin-btn:hover {
+            background: #8e6027;
+        }
+
+        .item-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .item-row {
+            background: #17324d;
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .item-info h4 {
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+
+        .item-info p {
+            color: #d9e4ec;
+            font-size: 0.9rem;
+        }
+
+        .delete-btn {
+            background: #ef4444;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .delete-btn:hover {
+            background: #dc2626;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CURSOR EFFECT -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAV BAR -->
+    <nav class="nav-bar">
+        <a href="index.html" class="Logo">
+            <span class="icon"></span>SUMMERA
+        </a>
+        <button class="menu-bar-but" id="menu-bar-but">☰</button>
+    </nav>
+
+    <!-- MORE SHEET OVERLAY -->
+    <div class="more-sheet-overlay" id="more-sheet-overlay">
+        <div class="more-sheet">
+            <a href="index.html" class="overlay-link">Home</a>
+            <a href="resorts.html" class="overlay-link">Resorts</a>
+            <a href="hotels.html" class="overlay-link">Hotels</a>
+            <a href="admin.html" class="overlay-link">Admin Dashboard</a>
+            <button class="more-close" id="more-close">Close</button>
+        </div>
+    </div>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- MAIN ADMIN PANEL -->
+    <main class="admin-container">
+        <!-- ADD ITEM FORM -->
+        <div class="admin-card">
+            <h2>Add New Destination / Hotel</h2>
+            <form class="admin-form" id="addItemForm">
+                <div class="input-group">
+                    <label for="item-title">Title / Name</label>
+                    <input type="text" id="item-title" placeholder="e.g. Rixos Premium Seagate" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="item-location">Location</label>
+                    <input type="text" id="item-location" placeholder="e.g. Sharm El Sheikh, Egypt" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="item-desc">Description</label>
+                    <textarea id="item-desc" rows="3" placeholder="Brief description of the resort/hotel..." required></textarea>
+                </div>
+
+                <button type="submit" class="admin-btn">Add Destination</button>
+            </form>
+        </div>
+
+        <!-- MANAGE EXISTING ITEMS -->
+        <div class="admin-card">
+            <h2>Manage Destinations</h2>
+            <div id="admin-items-list" class="item-list">
+                <!-- Loaded dynamically via admin.js -->
+            </div>
+        </div>
+    </main>
+
+    <!-- JS SCRIPTS -->
+    <script src="main.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
